@@ -1,0 +1,6 @@
+Name,age,birthyear,email
+John Doe,30,1995,john@example.com
+Alice Smith,25,2000,
+"Bob, Jr.",40,1985,bob@example.com
+Charlie,22,,
+Dana,,1999,dana@example.com
